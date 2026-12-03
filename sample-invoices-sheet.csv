@@ -1,0 +1,4 @@
+invoice_no,customer_name,amount,due_date,status,telegram_chat_id
+INV-001,Budi Santoso,1500000,2026-12-06,unpaid,123456789
+INV-002,Siti Aminah,750000,2026-12-02,unpaid,987654321
+INV-003,Andi Wijaya,2000000,2026-12-06,paid,555555555
